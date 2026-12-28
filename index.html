@@ -132,7 +132,7 @@
     filter:drop-shadow(0 25px 40px rgba(0,0,0,.55));animation:pop .55s cubic-bezier(.2,1.4,.4,1)}
   @keyframes pop{from{transform:scale(.6) translateY(40px);opacity:0}to{transform:none;opacity:1}}
   .card h2{font-size:8.2cqw;line-height:1.05;font-weight:800;color:var(--red);margin:0 0 .6cqw}
-  .card .role{font-size:2.3cqw;letter-spacing:.15em;text-transform:uppercase;color:#a06a1a;margin-bottom:2.2cqw;font-weight:600}
+  .card .role{white-space:pre-line;font-size:2.3cqw;letter-spacing:.15em;text-transform:uppercase;color:#a06a1a;margin-bottom:2.2cqw;font-weight:600}
   .card p{font-size:3.95cqw;line-height:1.4;font-weight:500;color:#3d080d}
   .card .sign{margin-top:2.4cqw;font-size:2.9cqw;font-weight:700;color:var(--red)}
   .card .close{position:absolute;right:3.5%;top:4%;border:none;background:rgba(255,248,230,.85);border-radius:50%;width:3.6cqw;height:3.6cqw;min-width:34px;min-height:34px;font-size:max(18px,2cqw);cursor:pointer;color:#a06a1a;box-shadow:0 2px 6px rgba(0,0,0,.2)}
@@ -225,7 +225,7 @@
 
 <script>
 // Побажання: перший — тімліду, далі 7 колег
-const LEAD = {nick:'Slavin', role:'Head of Editorial Team at FRACTAL New',
+const LEAD = {nick:'Slavin', role:'Head of Editorial Team\nat FRACTAL New',
   text:'Круто, що ведеш команду до нових вершин. Хай найліпші думки й далі приходять у дорозі, а 2027-й принесе мир, світанок у Каппадокії й політ над долиною Наска. І щоб швейцарський ніж знадобився лише для сиру!'};
 const TEAM = [
   {nick:'Abzac', text:'Бажаємо мирного року, у якому вистачає сил і на вершини, і на ліжко. Хай буде Італія з друзями, кава з прекрасним видом, концерт Måneskin і книжка, яку нарешті дістанеш із валізи 📚'},
